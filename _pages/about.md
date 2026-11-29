@@ -1,34 +1,80 @@
+
 ---
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Graduate Research Assistant | Department of Computer Science | <a href="https://www.pvamu.edu/">Prairie View A&M University</a>
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image: abdullah-khan.jpg
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Graduate Research Assistant</p>
+    <p>Computer Science</p>
+    <p>Prairie View A&M University</p>
+    <p>Texas, United States</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false
+social: false
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
+  scrollable: true
+  limit: 5
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
+  scrollable: true
+  limit: 3
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a Graduate Research Assistant and M.S. student in Computer Science at [Prairie View A&M University](https://www.pvamu.edu/), Texas, USA. My research interests lie at the intersection of artificial intelligence, machine learning, computer vision, and scientific machine learning, with an emphasis on developing intelligent, data-driven solutions for complex real-world problems.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Since Fall 2024, I have been conducting research under the supervision of Dr. Lin Li and Dr. Noushin Ghaffari, contributing to research supported by the U.S. Department of Defense (DoD). My work focuses on deep learning, computer vision, and generative modeling for advanced manufacturing and materials science.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+I also contribute to a National Science Foundation (NSF)-funded collaborative research initiative on ethical AI education, exploring generative AI, interactive storytelling, and game-based learning to advance responsible AI education.
+
+Prior to joining Prairie View A&M University, I completed an M.S. in Computer Science and Engineering with a specialization in Data Science at United International University and a B.S. in Computer Science and Engineering at Ahsanullah University of Science and Technology, Bangladesh.
+
+My research has resulted in publications in venues including IEEE/CVF WACV, IEEE ICMLA, IEEE Transactions on Industry Applications, and IEEE Data Descriptions.
+
+## Research Interests
+
+- Artificial Intelligence and Machine Learning
+- Computer Vision and Image Understanding
+- Deep Learning and Generative AI
+- Scientific Machine Learning
+- AI for Advanced Manufacturing
+- Time-Series Forecasting and Data Science
+- Responsible AI and AI Education
+
+## Current Research
+
+### Scientific Machine Learning for Material Sciences
+
+**Supported by the U.S. Department of Defense — Air Force Office of Scientific Research (AFOSR)**
+
+My research involves developing machine learning and computer vision methodologies for intelligent monitoring and analysis of additive manufacturing processes, including defect segmentation and electron optical image translation.
+
+[Project announcement](https://www.pvamu.edu/research/post/rivalry-meets-research-pvamu-tsu-launch-2-2m-machine-learning-project/)
+
+### Ethical AI Education
+
+**Supported by the National Science Foundation (NSF)**
+
+My current work explores the integration of generative AI, interactive storytelling, and game-based learning to support ethical AI education through interdisciplinary collaboration.
+
+[Project announcement](https://www.indianatech.edu/news/talwar-college-earns-500k-plus-in-research-grants/)
+
+## Research Highlights
+
+- **IEEE/CVF WACV 2026:** Automated pore detection and segmentation from in-situ FDM 3D printing videos.
+- **IEEE ICMLA 2026:** Attention-enhanced multi-scale GAN for electron optical image translation in electron beam powder bed fusion.
+- **IEEE Transactions on Industry Applications, 2025:** Enhanced Transformer-BiLSTM framework for day-ahead energy price forecasting.
+
+For a complete list of my research publications, please visit my [Google Scholar profile](https://scholar.google.com/citations?user=ci01z7sAAAAJ&hl=en).
+
+## Prospective Ph.D. Opportunities
+
+I am interested in pursuing doctoral research beginning in Fall 2027, particularly in artificial intelligence, computer vision, machine learning, and interdisciplinary scientific applications. I welcome opportunities for research collaboration and academic discussions.
