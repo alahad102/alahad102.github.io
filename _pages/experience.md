@@ -25,9 +25,13 @@ The collaborative award announced in August 2025 totals $2.2 million across part
 
 **Collaborative research on ethical AI education** — National Science Foundation.
 
-The initiative brings together Prairie View A&M University, Fairfield University, and Indiana Tech. My work explores generative AI and game-based approaches to ethical AI education.
+The initiative brings together Prairie View A&M University, Fairfield University, and Indiana Tech. My work includes AI ethics case-study development, instructional material preparation, and contributions to the Cedar Loop educational game (NSF IUSE: EDU, Award #2518485).
 
 [Official Indiana Tech announcement](https://www.indianatech.edu/news/talwar-college-earns-500k-plus-in-research-grants/)
+
+## Teaching and Workshop Instruction
+
+**Summer 2025 and Summer 2026** — Assisted faculty with DoD-supported summer research workshops, prepared and delivered lectures, and designed hands-on projects. See [Teaching](/teaching/) for details.
 
 ## Education
 

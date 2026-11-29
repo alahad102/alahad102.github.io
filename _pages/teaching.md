@@ -1,15 +1,28 @@
 ---
 layout: page
+title: Teaching
 permalink: /teaching/
-title: teaching
-description: Course materials, schedules, and resources for classes taught.
-nav: false
-nav_order: 6
-calendar: true
+nav: true
+nav_order: 4
+description: Research workshop instruction and educational material development.
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+## Summer Research Workshops
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+**Prairie View A&M University · DoD-supported research initiative**  
+**Summer 2025 and Summer 2026**
 
-{% include courses.liquid %}
+As a Graduate Research Assistant, I supported faculty-led summer research workshops in machine learning and additive manufacturing.
+
+- Prepared technical lectures and instructional materials.
+- Delivered lectures to workshop participants.
+- Designed hands-on projects and practical learning activities.
+- Assisted faculty in conducting the workshops.
+
+## AI Ethics Instructional Materials
+
+**NSF IUSE: EDU · Fall 2026–Present**
+
+I develop case studies, lecture notes, presentation materials, and discussion prompts to support ethical AI education, with a focus on creativity, authorship, and intellectual ownership.
+
+[Related research: Cedar Loop](/research/cedar-loop/)
