@@ -9,13 +9,11 @@ profile:
   image: abdullah-khan.jpg
   image_circular: false
   more_info: >
-    <p>Graduate Research Assistant</p>
-    <p>Department of Computer Science</p>
-    <p>Prairie View A&amp;M University</p>
-    <p>Texas, United States</p>
+    <p>Prairie View, Texas, USA</p>
+    <p><a href="mailto:akhan2@pvamu.edu">akhan2@pvamu.edu</a></p>
 
 selected_papers: false
-social: false
+social: true
 
 announcements:
   enabled: false
@@ -33,6 +31,10 @@ I am a Graduate Research Assistant and M.S. student in Computer Science at [Prai
 Since Fall 2024, I have contributed to research supported by the U.S. Department of Defense (DoD), focusing on computer vision and machine learning for additive manufacturing and materials science. Since Fall 2026, I have also contributed to a National Science Foundation (NSF)-funded collaborative initiative on ethical AI education, exploring generative AI, interactive storytelling, and game-based learning.
 
 Prior to joining Prairie View A&M University, I completed an M.S. in Computer Science and Engineering with a specialization in Data Science at United International University and a B.S. in Computer Science and Engineering at Ahsanullah University of Science and Technology, Bangladesh.
+
+## Academic Profiles
+
+[Google Scholar](https://scholar.google.com/citations?user=ci01z7sAAAAJ) · [GitHub](https://github.com/alahad102) · [LinkedIn](https://www.linkedin.com/in/al-ahad-36664b198) · [ORCID](https://orcid.org/0009-0007-1909-1087)
 
 ## Research Interests
 
