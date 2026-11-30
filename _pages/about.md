@@ -10,7 +10,7 @@ profile:
   image_circular: false
   more_info: >
     <p>Prairie View, Texas, USA</p>
-    <p><a href="mailto:akhan2@pvamu.edu">akhan2@pvamu.edu</a></p>
+    <p><a href="mailto:akhan26@pvamu.edu">akhan26@pvamu.edu</a></p>
 
 selected_papers: false
 social: false
