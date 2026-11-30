@@ -7,6 +7,8 @@ nav_order: 1
 description: Ongoing and completed research in computer vision, scientific machine learning, and responsible AI.
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+
 ## Ongoing Research
 
 ### [Cross-Material Generalization for Pore Detection in FDM 3D Printing](/research/cross-material-pore-detection/)
@@ -15,7 +17,6 @@ description: Ongoing and completed research in computer vision, scientific machi
 
 This study investigates whether segmentation models trained on one printing material generalize to another, and how limited target-domain annotations can support adaptation. My work includes temporal data partitioning, unified evaluation, comparative model benchmarking, and few-shot fine-tuning.
 
-[Research details](/research/cross-material-pore-detection/)
 
 ### [Cedar Loop: Teaching Responsible AI Through Play](/research/cedar-loop/)
 
@@ -23,7 +24,6 @@ This study investigates whether segmentation models trained on one printing mate
 
 A collaborative educational research project using a story-driven Unreal Engine 5 game and case-based learning to teach responsible AI. I develop ethics case studies and instructional materials and contribute to mission design.
 
-[Research details](/research/cedar-loop/)
 
 ## Completed Research
 
@@ -35,7 +35,7 @@ Comparative evaluation of modern segmentation models for automated pore detectio
 
 Attention-enhanced multi-scale generative adversarial networks for electron optical image translation in electron beam powder bed fusion.
 
-### Time-series modeling and forecasting — IEEE Transactions, 2025
+### Time-series modeling and forecasting — IEEE Transactions, 2026 (online 2025)
 
 Hybrid Transformer and bidirectional LSTM architectures for day-ahead energy price forecasting, building on earlier work presented at IEEE KPEC.
 

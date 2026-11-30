@@ -7,6 +7,8 @@ nav_order: 4
 description: Research workshop instruction and educational material development.
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+
 ## Summer Research Workshops
 
 **Prairie View A&M University · DoD-supported research initiative**  

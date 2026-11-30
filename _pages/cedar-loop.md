@@ -6,6 +6,8 @@ nav: false
 description: NSF-supported research in ethical AI education and game-based learning.
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+
 **Status:** Ongoing — early production  
 **My role:** Graduate Research Assistant, Prairie View A&M University  
 **Funding:** National Science Foundation, IUSE: EDU, Award #2518485  

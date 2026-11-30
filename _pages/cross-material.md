@@ -6,6 +6,8 @@ nav: false
 description: Ongoing journal extension of WACV 2026.
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+
 **Status:** Manuscript in preparation  
 **Research support:** U.S. Department of Defense  
 **Related publication:** IEEE/CVF WACV 2026

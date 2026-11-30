@@ -1,8 +1,8 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: 'Graduate Research Assistant | Department of Computer Science | <a href="https://www.pvamu.edu/">Prairie View A&amp;M University</a>'
+subtitle: 'Graduate Research Assistant · M.S. in Computer Science · <a href="https://www.pvamu.edu/">Prairie View A&amp;M University</a>'
 
 profile:
   align: right
@@ -13,7 +13,7 @@ profile:
     <p><a href="mailto:akhan2@pvamu.edu">akhan2@pvamu.edu</a></p>
 
 selected_papers: false
-social: true
+social: false
 
 announcements:
   enabled: false
@@ -26,52 +26,31 @@ latest_posts:
   limit: 3
 ---
 
-I am a Graduate Research Assistant and M.S. student in Computer Science at [Prairie View A&M University](https://www.pvamu.edu/), Texas, USA. My research interests include artificial intelligence, computer vision, deep learning, and scientific machine learning, with a focus on data-driven approaches to complex engineering problems.
+<link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
 
-Since Fall 2024, I have contributed to research supported by the U.S. Department of Defense (DoD), focusing on computer vision and machine learning for additive manufacturing and materials science. Since Fall 2026, I have also contributed to a National Science Foundation (NSF)-funded collaborative initiative on ethical AI education, exploring generative AI, interactive storytelling, and game-based learning.
+I am a graduate researcher at Prairie View A&M University working on **computer vision, deep learning and scientific machine learning**, with a focus on reliable AI for complex engineering systems.
 
-Prior to joining Prairie View A&M University, I completed an M.S. in Computer Science and Engineering with a specialization in Data Science at United International University and a B.S. in Computer Science and Engineering at Ahsanullah University of Science and Technology, Bangladesh.
+Since Fall 2024, I have contributed to DoD-supported research on visual monitoring and scientific imaging for additive manufacturing. Since Fall 2026, I have also contributed to an NSF-funded initiative on responsible AI education through case-based learning and interactive game design.
 
-## Academic Profiles
+I previously earned an M.S. in Computer Science and Engineering (Data Science) from United International University and a B.S. in Computer Science and Engineering from Ahsanullah University of Science and Technology, Bangladesh.
+
+**I am seeking Ph.D. opportunities for Fall 2027** in computer vision, machine learning and related interdisciplinary areas.
 
 [Google Scholar](https://scholar.google.com/citations?user=ci01z7sAAAAJ) · [GitHub](https://github.com/alahad102) · [LinkedIn](https://www.linkedin.com/in/al-ahad-36664b198) · [ORCID](https://orcid.org/0009-0007-1909-1087)
 
-## Research Interests
+## Research interests
 
-- Artificial Intelligence and Machine Learning
-- Computer Vision and Image Understanding
-- Deep Learning and Generative AI
-- Scientific Machine Learning
-- AI for Advanced Manufacturing
-- Time-Series Forecasting and Data Science
-- Responsible AI and AI Education
+Computer vision · Generative modeling · Domain adaptation and data-efficient learning · Scientific machine learning · Time-series forecasting · Responsible AI
 
-## Current Research
+## Selected publications
 
-### Scientific Machine Learning for Material Sciences
+- **WACV 2026** — In-situ pore detection and segmentation for FDM additive manufacturing.
+- **ICMLA 2026** — Attention-enhanced GANs for electron optical image translation.
+- **IEEE Transactions on Industry Applications, 2026** (online 2025) — Hybrid Transformer-BiLSTM for electricity price forecasting.
 
-**Supported by the U.S. Department of Defense — Air Force Office of Scientific Research (AFOSR)**
+[View all publications](/publications/) · [Explore ongoing research](/research/)
 
-My research involves computer vision and deep learning for additive manufacturing, including pore segmentation and electron optical image translation.
+## Current research
 
-[Project announcement](https://www.pvamu.edu/research/post/rivalry-meets-research-pvamu-tsu-launch-2-2m-machine-learning-project/)
-
-### Ethical AI Education
-
-**Supported by the National Science Foundation (NSF)**
-
-My work explores generative AI, interactive storytelling, and game-based learning to support ethical AI education.
-
-[Project announcement](https://www.indianatech.edu/news/talwar-college-earns-500k-plus-in-research-grants/)
-
-## Selected Research Highlights
-
-- **IEEE/CVF WACV 2026:** Automated pore detection and segmentation from in-situ FDM 3D printing videos.
-- **IEEE ICMLA 2026:** Attention-enhanced multi-scale GAN for electron optical image translation in electron beam powder bed fusion.
-- **IEEE Transactions on Industry Applications, 2025:** Enhanced Transformer-BiLSTM framework for day-ahead energy price forecasting.
-
-For my complete publication list, please visit my [Google Scholar profile](https://scholar.google.com/citations?user=ci01z7sAAAAJ&hl=en).
-
-## Prospective Ph.D. Opportunities
-
-I am interested in pursuing doctoral research beginning in Fall 2027 in artificial intelligence, computer vision, machine learning, and interdisciplinary scientific applications. I welcome academic discussions and research collaboration opportunities.
+- [Cross-material generalization for pore detection](/research/cross-material-pore-detection/) — DoD-supported journal extension of WACV 2026; manuscript in preparation.
+- [Cedar Loop: Teaching Responsible AI Through Play](/research/cedar-loop/) — NSF-supported educational research; ongoing.

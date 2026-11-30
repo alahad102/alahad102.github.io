@@ -7,6 +7,8 @@ nav_order: 3
 description: Graduate research and academic background.
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+
 ## Graduate Research Assistant
 
 **Prairie View A&M University — Department of Computer Science**  
@@ -19,7 +21,7 @@ Fall 2024–Present
 
 **Center for Scientific Machine Learning for Material Sciences** — U.S. Department of Defense, Air Force Office of Scientific Research (AFOSR).
 
-The collaborative award announced in August 2025 totals $2.2 million across participating institutions, including $600,000 allocated to PVAMU. My research interests within this area include visual monitoring and scientific imaging for additive manufacturing.
+The collaborative award announced in August 2025 totals USD 2.2 million across participating institutions, including USD 600,000 allocated to PVAMU. My research interests within this area include visual monitoring and scientific imaging for additive manufacturing.
 
 [Official PVAMU announcement](https://www.pvamu.edu/research/post/rivalry-meets-research-pvamu-tsu-launch-2-2m-machine-learning-project/)
 

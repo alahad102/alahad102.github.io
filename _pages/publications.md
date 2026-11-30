@@ -2,16 +2,19 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: Selected research contributions and complete publication list.
+description: First-author research, co-authored publications and preprints.
 nav: true
 nav_order: 2
 ---
+
+<link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
 
 [Google Scholar](https://scholar.google.com/citations?user=ci01z7sAAAAJ) · 5 first-author papers
 
 ## First-Author Publications
 
-**Automated Pore Detection from In-Situ FDM 3D Printing Video: A Comparative Evaluation of Modern Segmentation Models**  
+### Automated Pore Detection from In-Situ FDM 3D Printing Video: A Comparative Evaluation of Modern Segmentation Models
+
 **Abdullah Al Ahad Khan**, Md Shariful Islam, Lin Li, Lai Jiang, Noushin Ghaffari.  
 *Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2026*.
 
@@ -21,7 +24,8 @@ Benchmarked four segmentation architectures on 1,607 annotated in-situ FDM video
 
 ---
 
-**Attention-Enhanced Multi-Scale GAN for In-Operando Electron Optical Image Translation in Electron Beam Powder Bed Fusion**  
+### Attention-Enhanced Multi-Scale GAN for In-Operando Electron Optical Image Translation in Electron Beam Powder Bed Fusion
+
 **Abdullah Al Ahad Khan**, Kijoon Lee, Toan D. Truong, Lin Li, Noushin Ghaffari, Mohsen Taheri Andani.  
 *2026 25th International Conference on Machine Learning and Applications (ICMLA), 2026*.
 
@@ -31,7 +35,8 @@ Developed an attention-enhanced multi-scale GAN for dark-to-bright electron opti
 
 ---
 
-**Enhanced Transformer-BiLSTM Deep Learning Framework for Day-Ahead Energy Price Forecasting**  
+### Enhanced Transformer-BiLSTM Deep Learning Framework for Day-Ahead Energy Price Forecasting
+
 **Abdullah Al Ahad Khan**, Md Habib Ullah, Ruchira Tabassum, Md Faisal Kabir.  
 *IEEE Transactions on Industry Applications, 2026 (published online in 2025)*.
 
@@ -41,7 +46,8 @@ Developed a hybrid Transformer-BiLSTM framework for day-ahead electricity price 
 
 ---
 
-**A Transformer-BiLSTM based Hybrid Deep Learning Approach for Day-Ahead Electricity Price Forecasting**  
+### A Transformer-BiLSTM based Hybrid Deep Learning Approach for Day-Ahead Electricity Price Forecasting
+
 **Abdullah Al Ahad Khan**, Md Habib Ullah, Ruchira Tabassum, Md Faisal Kabir.  
 *2024 IEEE Kansas Power and Energy Conference (KPEC), 2024*.
 
@@ -51,7 +57,8 @@ Introduced a hybrid Transformer-BiLSTM approach for day-ahead electricity price 
 
 ---
 
-**Deep Learning for Traffic Data Mining**  
+### Deep Learning for Traffic Data Mining
+
 **Abdullah Al Ahad Khan**, Siraj Us Salekin, Mushfika Sharmin Rahman, Dewan Md. Farid.  
 *2023 6th International Conference on Electrical Information and Communication Technology (EICT), 2023*.
 
@@ -63,7 +70,8 @@ Compared five deep learning architectures for traffic volume forecasting using e
 
 ## Co-Authored Publications
 
-**Descriptor: Global Electricity Markets Load Forecasting and Planning Dataset (GloElecLoad)**  
+### Descriptor: Global Electricity Markets Load Forecasting and Planning Dataset (GloElecLoad)
+
 Sayed Mohsin Reza, Md Habib Ullah, **Abdullah Al Ahad Khan**, Siraj Us Salekin, Ali M. S. Al-Bayati, Bhanu Babaiahgari, David González Romero, Jesús Rodríguez Molina.  
 *IEEE Data Descriptions, 2026*.
 
@@ -71,7 +79,8 @@ Sayed Mohsin Reza, Md Habib Ullah, **Abdullah Al Ahad Khan**, Siraj Us Salekin, 
 
 ---
 
-**Descriptor: Unified Cross-Regional Time-Series Day-Ahead Electricity Price Dataset (UniElecPrice)**  
+### Descriptor: Unified Cross-Regional Time-Series Day-Ahead Electricity Price Dataset (UniElecPrice)
+
 Md Habib Ullah, Sayed Mohsin Reza, Lasya Madhuri Gundapaneni, Pranav Balachander, Bhanu Babaiahgari, **Abdullah Al Ahad Khan**.  
 *IEEE Data Descriptions, 2025*.
 
@@ -79,7 +88,8 @@ Md Habib Ullah, Sayed Mohsin Reza, Lasya Madhuri Gundapaneni, Pranav Balachander
 
 ---
 
-**Real-Time Energy Price Forecasting using BiLSTM-Autoencoder Deep Learning Model**  
+### Real-Time Energy Price Forecasting using BiLSTM-Autoencoder Deep Learning Model
+
 Soumya Namani, Md Al Amin, Md Ochiuddin Miah, **Abdullah Al Ahad Khan**, Md Faisal Kabir, Md Habib Ullah.  
 *2024 IEEE Energy Conversion Congress and Exposition (ECCE), 2024*.
 
@@ -87,7 +97,8 @@ Soumya Namani, Md Al Amin, Md Ochiuddin Miah, **Abdullah Al Ahad Khan**, Md Fais
 
 ---
 
-**Machine Learning-Driven Water Quality Index Prediction: Enhancing Accuracy with Gradient Boosting and Explainable AI for Sustainable Water Monitoring**  
+### Machine Learning-Driven Water Quality Index Prediction: Enhancing Accuracy with Gradient Boosting and Explainable AI for Sustainable Water Monitoring
+
 Md. Jahidul Islam, Siraj Us Salekin, Asif Anzum, Nafis Zaman, **Abdullah Al Ahad Khan**, Dilip Sarkar, Md. Liton Rabbani, Md. Tarek Hossain.  
 *Applied Agriculture Sciences, 2024*.
 
@@ -95,7 +106,8 @@ Md. Jahidul Islam, Siraj Us Salekin, Asif Anzum, Nafis Zaman, **Abdullah Al Ahad
 
 ---
 
-**Bangladeshi Native Vehicle Classification Employing YOLOv8**  
+### Bangladeshi Native Vehicle Classification Employing YOLOv8
+
 Siraj Us Salekin, Md. Hasib Ullah, **Abdullah Al Ahad Khan**, Md. Shah Jalal, Huu-Hoa Nguyen, Dewan Md. Farid.  
 *Intelligent Systems and Data Science (ISDS 2023), 2024 (published online in 2023)*.
 
@@ -105,7 +117,8 @@ Siraj Us Salekin, Md. Hasib Ullah, **Abdullah Al Ahad Khan**, Md. Shah Jalal, Hu
 
 ## Preprints
 
-**Evaluation of Water Quality Assessment Through Machine Learning: A Water Quality Index-Based Approach**  
+### Evaluation of Water Quality Assessment Through Machine Learning: A Water Quality Index-Based Approach
+
 Md. Jahidul Islam, Siraj Us Salekin, Md Shahriar Abdullah, Nafis Zaman, **Abdullah Al Ahad Khan**.  
 *Research Square (Preprint), 2024*.
 
