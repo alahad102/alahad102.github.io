@@ -4,7 +4,7 @@ title: Teaching
 permalink: /teaching/
 nav: true
 nav_order: 4
-description: Research workshop instruction and educational material development.
+description: Research workshop instruction, undergraduate research mentoring, and educational material development.
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
@@ -28,3 +28,12 @@ As a Graduate Research Assistant, I supported faculty-led summer research worksh
 I develop case studies, lecture notes, presentation materials, and discussion prompts to support ethical AI education, with a focus on creativity, authorship, and intellectual ownership.
 
 [Related research: Cedar Loop](/research/cedar-loop/)
+
+## Undergraduate Research Mentoring
+
+**Prairie View A&M University**
+
+Provided technical guidance to an undergraduate mathematics student on an interdisciplinary research project involving fractal geometry, generative AI, and computer vision.
+
+- Assisted with technical research implementation and experimental evaluation.
+- Contributed to the preparation of an unpublished collaborative research manuscript.

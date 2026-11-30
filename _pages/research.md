@@ -4,7 +4,7 @@ title: Research
 permalink: /research/
 nav: true
 nav_order: 1
-description: Ongoing and completed research in computer vision, scientific machine learning, and responsible AI.
+description: Ongoing and completed research in applied machine learning, computer vision, and responsible AI.
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
@@ -51,4 +51,4 @@ See my [publications](/publications/) for the complete list of research outputs.
 
 ## Future Research Directions
 
-I am interested in exploring robust and data-efficient computer vision, domain adaptation, scientific machine learning, and trustworthy AI for complex engineering systems.
+My future research interests include developing robust, reliable, and data-efficient machine learning methods for real-world applications, particularly in computer vision, generative AI, domain generalization, and adaptation. I am also interested in exploring reinforcement learning, robotics, and large language models, with an emphasis on their practical applications across diverse domains.

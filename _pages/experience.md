@@ -12,7 +12,7 @@ description: Graduate research and academic background.
 ## Graduate Research Assistant
 
 **Prairie View A&M University — Department of Computer Science**  
-Fall 2024–Present
+September 2024–Present
 
 - Contribute to DoD-supported research in computer vision, deep learning, and additive manufacturing.
 - Since Fall 2026, contribute to NSF-supported collaborative research on ethical AI education.
@@ -33,9 +33,11 @@ The initiative brings together Prairie View A&M University, Fairfield University
 
 [Official Indiana Tech announcement](https://www.indianatech.edu/news/talwar-college-earns-500k-plus-in-research-grants/)
 
-## Teaching and Workshop Instruction
+## Teaching and Research Mentoring
 
 **Summer 2025 and Summer 2026** — Assisted faculty with DoD-supported summer research workshops, prepared and delivered lectures, and designed hands-on projects. See [Teaching](/teaching/) for details.
+
+I also provided technical research guidance to an undergraduate mathematics student on an interdisciplinary project involving fractal geometry, generative AI, and computer vision. See [Teaching](/teaching/) for details.
 
 ## Education
 
