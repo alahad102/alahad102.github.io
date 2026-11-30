@@ -30,7 +30,7 @@ latest_posts:
 
 I am a graduate researcher at Prairie View A&M University working on **computer vision, deep learning and scientific machine learning**, with a focus on reliable AI for complex engineering systems.
 
-Since Fall 2024, I have contributed to DoD-supported research on visual monitoring and scientific imaging for additive manufacturing. Since Fall 2026, I have also contributed to an NSF-funded initiative on responsible AI education through case-based learning and interactive game design.
+Since Fall 2024, I have contributed to AFOSR-supported research on visual monitoring and scientific imaging for additive manufacturing at Prairie View A&M University, within a multi-institutional research initiative involving Texas Southern University, Texas A&M University, and the University of Michigan. Since Fall 2026, I have also contributed to an NSF-funded initiative on responsible AI education through case-based learning and interactive game design.
 
 I previously earned an M.S. in Computer Science and Engineering (Data Science) from United International University and a B.S. in Computer Science and Engineering from Ahsanullah University of Science and Technology, Bangladesh.
 
@@ -53,4 +53,5 @@ Computer vision · Generative modeling · Domain adaptation and data-efficient l
 ## Current research
 
 - [Cross-material generalization for pore detection](/research/cross-material-pore-detection/) — DoD-supported journal extension of WACV 2026; manuscript in preparation.
+- **XCT-validated defect detection using generative AI** — Collaborative extension of ICMLA 2026; manuscript submitted, decision pending. [Research overview](/research/#xct-validated-defect-detection-using-generative-ai).
 - [Cedar Loop: Teaching Responsible AI Through Play](/research/cedar-loop/) — NSF-supported educational research; ongoing.

@@ -2,16 +2,20 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: First-author research, co-authored publications and preprints.
+description: Selected research contributions and complete publication list.
 nav: true
 nav_order: 2
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
 
-[Google Scholar](https://scholar.google.com/citations?user=ci01z7sAAAAJ) · 5 first-author papers
+**86 citations · h-index 5 · i10-index 4**  
+10 journal and conference papers (5 first-author) · 1 preprint  
+[Google Scholar](https://scholar.google.com/citations?user=ci01z7sAAAAJ) · Metrics as of November 27, 2026
 
-## First-Author Publications
+## Selected Publications
+
+Five first-author papers.
 
 ### Automated Pore Detection from In-Situ FDM 3D Printing Video: A Comparative Evaluation of Modern Segmentation Models
 
@@ -68,7 +72,7 @@ Compared five deep learning architectures for traffic volume forecasting using e
 
 ---
 
-## Co-Authored Publications
+## Additional Publications
 
 ### Descriptor: Global Electricity Markets Load Forecasting and Planning Dataset (GloElecLoad)
 

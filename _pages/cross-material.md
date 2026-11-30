@@ -9,7 +9,7 @@ description: Ongoing journal extension of WACV 2026.
 <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
 
 **Status:** Manuscript in preparation  
-**Research support:** U.S. Department of Defense  
+**Research support:** U.S. Department of Defense (AFOSR); related WACV paper acknowledges award FA9550-23-1-0725  
 **Related publication:** IEEE/CVF WACV 2026
 
 ## Research Motivation

@@ -21,7 +21,9 @@ Fall 2024–Present
 
 **Center for Scientific Machine Learning for Material Sciences** — U.S. Department of Defense, Air Force Office of Scientific Research (AFOSR).
 
-The collaborative award announced in August 2025 totals USD 2.2 million across participating institutions, including USD 600,000 allocated to PVAMU. My research interests within this area include visual monitoring and scientific imaging for additive manufacturing.
+My WACV 2026 and ICMLA 2026 publications acknowledge partial support from AFOSR under award **FA9550-23-1-0725**. My current work extends these research directions through cross-material pore segmentation and collaborative XCT-based validation of GAN-enhanced imagery.
+
+The center is a multi-institutional research collaboration led by Texas Southern University, with Texas A&M University, the University of Michigan, and Prairie View A&M University as research partners. I participate through my Graduate Research Assistant role at PVAMU. The institutional collaboration received approximately USD 2.2 million in funding, including USD 600,000 allocated to PVAMU.
 
 [Official PVAMU announcement](https://www.pvamu.edu/research/post/rivalry-meets-research-pvamu-tsu-launch-2-2m-machine-learning-project/)
 
