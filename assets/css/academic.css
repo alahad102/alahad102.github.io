@@ -1,1 +1,45 @@
-
+/* Academic portfolio: additive styles; no theme files replaced. */
+html:root {
+  --global-theme-color: #245780;
+  --global-hover-color: #173e60;
+  --global-text-color: #263340;
+  --global-text-color-light: #526271;
+  --global-bg-color: #ffffff;
+  --global-divider-color: #dce3ea;
+  --global-footer-bg-color: #f2f5f8;
+  --global-footer-text-color: #526271;
+  --global-footer-link-color: #245780;
+  --academic-heading: #20364c;
+  --academic-muted: #526271;
+  --academic-rule: #dce3ea;
+}
+html[data-theme="dark"], html.dark {
+  --global-theme-color: #9bc9f1;
+  --global-hover-color: #c6e2fa;
+  --global-text-color: #e1e7ee;
+  --global-text-color-light: #b4c3d1;
+  --global-bg-color: #17212b;
+  --global-divider-color: #384a5a;
+  --global-footer-bg-color: #202e3b;
+  --global-footer-text-color: #b4c3d1;
+  --global-footer-link-color: #9bc9f1;
+  --academic-heading: #e4edf6;
+  --academic-muted: #b4c3d1;
+  --academic-rule: #384a5a;
+}
+body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 16px; line-height: 1.65; font-weight: 400; }
+.post-title { font-size: clamp(1.85rem, 4vw, 2.5rem); line-height: 1.2; font-weight: 650; color: var(--academic-heading); letter-spacing: -0.025em; }
+.post-description { color: var(--academic-muted); line-height: 1.55; }
+article h2, .post h2 { font-size: 1.45rem; line-height: 1.3; font-weight: 650; color: var(--academic-heading); margin: 1.8rem 0 .75rem; padding-bottom: .35rem; border-bottom: 1px solid var(--academic-rule); }
+article h3, .post h3 { font-size: 1.12rem; line-height: 1.45; font-weight: 650; color: var(--academic-heading); margin: 1.25rem 0 .4rem; }
+article p, .post p { margin-bottom: .9rem; }
+article a, .post a { color: var(--global-theme-color); text-decoration: underline; text-decoration-thickness: .06em; text-underline-offset: .16em; }
+article a:hover, .post a:hover { color: var(--global-hover-color); }
+article hr, .post hr { border: 0; border-top: 1px solid var(--academic-rule); margin: 1.15rem 0; opacity: 1; }
+article li, .post li { margin-bottom: .3rem; }
+.profile .more-info { font-family: inherit; font-size: .88rem; line-height: 1.55; }
+.profile .more-info p { margin: .15rem 0; }
+.profile img { border-radius: 6px; box-shadow: none !important; }
+.navbar a, nav a { font-weight: 500; }
+@media (max-width: 600px) { body { font-size: 15.5px; } article h2, .post h2 { font-size: 1.3rem; } .profile .more-info { overflow-wrap: anywhere; } }
+@media print { nav, .navbar, #navbar, footer { display: none !important; } body { padding: 0 !important; margin: 0 !important; background: white !important; color: black !important; } article h2, article h3, .post h2, .post h3 { break-after: avoid; } p { orphans: 3; widows: 3; } }
